@@ -11,7 +11,7 @@ class Config:
     # 默认使用 MySQL（如果没配置环境变量则用本地 root 用户）
     SQLALCHEMY_DATABASE_URI = os.environ.get(
         "DATABASE_URL",
-        "mysql+pymysql://root:m11203002@localhost:3306/huawei"
+        "mysql+pymysql://@localhost:3306/huawei"
     )
     SQLALCHEMY_TRACK_MODIFICATIONS = False
 
